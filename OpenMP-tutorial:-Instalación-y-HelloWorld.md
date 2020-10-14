@@ -50,5 +50,6 @@ int main()
 }
 ```
 Como resultado, podemos ver los resultados:
-* [Sin paralelización](https://github.com/AntonioDehesa/Tutorial-Multiprocesadores/blob/main/Images/SinParalel.JPG)
-* [Con paralelización](https://github.com/AntonioDehesa/Tutorial-Multiprocesadores/blob/main/Images/ConParalel.JPG)
+<br />
+![Sin paralelización](https://github.com/AntonioDehesa/Tutorial-Multiprocesadores/blob/main/Images/SinParalel.JPG)
+![Con paralelización](https://github.com/AntonioDehesa/Tutorial-Multiprocesadores/blob/main/Images/ConParalel.JPG)
